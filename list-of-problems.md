@@ -27,6 +27,7 @@ Will Bob miss the bus? (overslept, today is sunny) (we only care about A): edit 
 Will Bob miss the bus? (woke up on time, today is sunny) (NOT A): edit w1 and threshold from 0 to -1, w2 = 0
 
 **3+ INPUTS**
+
 Can I go on the amusement park ride, have ticket, NOT carrying drink, and tall enough (A and NOT B and C): edit threshold to 0, w1 = 1, w2 = -2, w3 = 1
 
 Can I go on the amusement park ride, have ticket, NOT carrying drink, and tall enough (A and NOT B and C): edit w2 to -2, w1 = 1, w2 = 1, w3 = 1, threshold = 0
