@@ -12,11 +12,14 @@ Can I go to the swimming pool, summer and **not** raining (A and NOT B): edit w2
 
 Not Peanut Butter and Not Jelly (NOT A and NOT B): edit threshold from 1 to -1, where w1 = -1, w2 = -1
 
+Will we have indoor recess today (raining OR snowing)? (OR function): edit the threshold from 1 to 0.5
+
+Can I go on the class field trip (permission slip AND NOT misbehaved)? (A and NOT B): 
+
 Can I go on the amusement park ride, have ticket, NOT carrying drink, and tall enough (A and NOT B and C): edit threshold to 0, w1 = 1, w2 = -2, w3 = 1
 
 Can I go on the amusement park ride, have ticket, NOT carrying drink, and tall enough (A and NOT B and C): edit w2 to -2, w1 = 1, w2 = 1, w3 = 1, threshold = 0
 
-Will we have indoor recess today (raining OR snowing)? (OR function): edit the threshold from 1 to 0.5
 
 ***
 
