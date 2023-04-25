@@ -1,0 +1,11 @@
+{| class="wikitable" style="margin:auto"
+|+ Neuron Sandbox Problems
+|-
+! Function !! Settings !! Sumary
+|-
+| x AND y || 1 1 : 0q || peanut butter and jelly
+|-
+| x AND Y || 1 1 : -1q || peanut butter and jelly
+|-
+| x OR y || 1 1 : 1q || rain or snow
+|}
