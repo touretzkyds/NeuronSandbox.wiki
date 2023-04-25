@@ -1,11 +1,13 @@
 {| class="wikitable" style="margin:auto"
 |+ Neuron Sandbox Problems
 |-
-! Function !! Settings !! Sumary
+! Function !! Setup !! Sumary !! Notes
 |-
-| x AND y || 1 1 : 0q || peanut butter and jelly
+| x AND y || 1 1 : 0q || peanut butter and jelly ||
 |-
-| x AND Y || 1 1 : -1q || peanut butter and jelly
+| x AND Y || 1 1 : -1q || peanut butter and jelly || negative initial threshold
 |-
-| x OR y || 1 1 : 1q || rain or snow
+| x OR y || 1 1 : 1q || rain or snow ||
+|-
+| (NOT x) AND (NOT y) || 0q 0q : -0.5 || not rain and not snow || negative weights and threshold
 |}
