@@ -1,13 +1,13 @@
 {| class="wikitable" style="margin:auto"
 |+ Neuron Sandbox Problems
 |-
-! Function !! Setup !! Sumary !! Notes
+! Function !! Setup !! Word Problem !! Summary !! Notes
 |-
-| a AND b || 1 1 > 0q || peanut butter and jelly ||
+| a AND b || 1 1 > 0q || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly ||
 |-
-| a AND b || 1 1 > -1q || peanut butter and jelly || negative initial threshold
+| a AND b || 1 1 > -1q || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly || negative initial threshold
 |-
-| a OR b || 1 1 > 1q || rain or snow ||
+| a OR b || 1 1 > 1q || Should I wear my boots today? I wear boots when it is either raining or snowingr || rain or snow ||
 |-
-| (NOT a) AND (NOT b) || 0q 0q > -0.5 || not rain and not snow || negative weights and threshold
+| (NOT a) AND (NOT b) || 0q 0q > -0.5 || Should I wear my boots today? I wear boots when it is either raining or snowing. || not rain and not snow || negative weights and threshold
 |}
