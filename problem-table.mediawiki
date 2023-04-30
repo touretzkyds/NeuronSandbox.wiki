@@ -10,4 +10,8 @@
 | a OR b || 1 1 > 1q || Should I wear my boots today? I wear boots when it is either raining or snowingr || rain or snow ||
 |-
 | (NOT a) AND (NOT b) || 0q 0q > -0.5 || Should I wear my boots today? I wear boots when it is either raining or snowing. || not rain and not snow || negative weights and threshold
+|-
+| a AND b || 0q 1 > 1 || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly || 
+|- 
+| a AND b || 1q 1q > 3.5 || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly || scaling weights based on threshold
 |}
