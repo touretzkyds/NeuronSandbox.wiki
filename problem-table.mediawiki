@@ -14,4 +14,6 @@
 | a AND b || 0q 1 > 1 || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly || 
 |- 
 | a AND b || 1q 1q > 3.5 || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly || scaling weights based on threshold
+|-
+| a AND NOT b || 1 1q > 0 || Can I go to the swimming pool? It must be sunny and not raining. || summer and raining || negative weights
 |}
