@@ -17,7 +17,7 @@
 |-
 | a AND NOT b || 1 1q > 0 || Can I go to the swimming pool? It must be sunny and not raining. || summer and raining || negative weights
 |- 
-| NOT a AND NOT b || -1 -1 > q0 || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || not peanut butter and not jelly
+| NOT a AND NOT b || -1 -1 > q0 || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || not peanut butter and not jelly ||
 |-
-| a OR b || 1 1 > q1 || Will we have indoor recess today? || raining or snowing 
+| a OR b || 1 1 > q1 || Will we have indoor recess today? || raining or snowing ||
 |}
