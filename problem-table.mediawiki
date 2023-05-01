@@ -26,4 +26,6 @@
 | a OR b || -1q 1 > 0 || Should I play outside? || need exercise or sunny ||
 |- 
 | a AND b || 2 2 > 1q || Can I make a peanut butter and jelly sandwich? I need both peanut butter and jelly. || peanut butter and jelly || scaled up AND
+|-
+| Should I play outside?
 |}
